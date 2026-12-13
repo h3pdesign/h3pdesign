@@ -19,33 +19,19 @@
 
 ## Start here
 
-| Product | What it is | Visit |
-| --- | --- | --- |
-| <img src="neon-icon.png" alt="" width="28"> Neon Vision Editor | Native code and Markdown editor for Apple platforms | [Product site](https://h3pdesign.github.io/Neon-Vision-Editor/) |
-| <img src="gitbird-icon.png" alt="" width="28"> GitBird | Focused macOS notifications for GitHub and GitLab | [Repository](https://github.com/h3pdesign/GitBird) |
-| <img src="liquid-record-icon.png" alt="" width="28"> Liquid Record | iPhone field recorder for WAV capture, markers, playback, and export | [Product site](https://h3pdesign.github.io/Liquid-Record-Public/) |
-| <img src="metrics-data-icon.png" alt="" width="28"> Metrics Data | Publisher KPIs for AdSense and GA4 | [Product site](https://h3pdesign.github.io/Metrics-Data-Public/) |
-| <img src="lingua-latina-icon.png" alt="" width="28"> Lingua Latina | Quiet Latin vocabulary, translation, and grammar companion | [Product site](https://h3pdesign.github.io/Lingua-Latina-Public/) |
-| <img src="morphia-icon.png" alt="" width="28"> Morphia | Generative art where every canvas is a real biology simulation | [Product site](https://h3pdesign.github.io/Morphia-Public/) |
-| <img src="image-sorter-icon.png" alt="" width="28"> Image Sorter | A deliberate queue for organizing, naming, and processing images | [Mac App Store](https://apps.apple.com/us/app/image-sorter-ai/id6832581913) |
-| <img src="vistral-icon.png" alt="" width="28"> Vistral | Private, explainable dashboards for the data you choose to explore | [App Store](https://apps.apple.com/us/app/vistral/id6759879882) |
-| <img src="broadside-icon.png" alt="" width="28"> Broadside | Newspaper-style reader for RSS/Atom feeds, Feedly and X | [Product site](https://h3pdesign.github.io/Broadside-Public/) |
-| <img src="history-vision-icon.png" alt="" width="28"> History Vision | Source-aware historical library with timelines and a Watch companion | [Product site](https://h3pdesign.github.io/History-Vision-Public/) |
-| <img src="release-assistant-icon.png" alt="" width="28"> Release Assistant | Guarded release workflows with clear checks and audit-ready output | [Docs](https://apps-h3p.com/apps/release-assistant/overview) |
-
-## On the App Store
-
-| App | App Store | Product site |
-| --- | --- | --- |
-| <img src="broadside-icon.png" alt="" width="28"> Broadside Newspaper | [App Store](https://apps.apple.com/us/app/broadside-newspaper/id6839681018) | [GitHub Pages](https://h3pdesign.github.io/Broadside-Public/) |
-| <img src="history-vision-icon.png" alt="" width="28"> History Vision | [App Store](https://apps.apple.com/us/app/history-vision/id6811299487) | [GitHub Pages](https://h3pdesign.github.io/History-Vision-Public/) |
-| <img src="image-sorter-icon.png" alt="" width="28"> Image Sorter AI | [Mac App Store](https://apps.apple.com/us/app/image-sorter-ai/id6832581913) | [GitHub Pages](https://h3pdesign.github.io/Image-Sorter-AI-Public/) |
-| <img src="lingua-latina-icon.png" alt="" width="28"> Lingua Latina | [App Store](https://apps.apple.com/us/app/lingua-latina/id6767503541) | [GitHub Pages](https://h3pdesign.github.io/Lingua-Latina-Public/) |
-| <img src="liquid-record-icon.png" alt="" width="28"> Liquid Record | [App Store](https://apps.apple.com/us/app/liquid-record-audio-recorder/id6812232944) | [GitHub Pages](https://h3pdesign.github.io/Liquid-Record-Public/) |
-| <img src="metrics-data-icon.png" alt="" width="28"> Metrics Data | [App Store](https://apps.apple.com/us/app/metrics-data/id6758959570) | [GitHub Pages](https://h3pdesign.github.io/Metrics-Data-Public/) |
-| <img src="morphia-icon.png" alt="" width="28"> Morphia: Living Art | [App Store](https://apps.apple.com/us/app/morphia-living-art/id6833573410) | [GitHub Pages](https://h3pdesign.github.io/Morphia-Public/) |
-| <img src="neon-icon.png" alt="" width="28"> Neon Vision Editor | [App Store](https://apps.apple.com/us/app/neon-vision-editor/id6758950965) | [GitHub Pages](https://h3pdesign.github.io/Neon-Vision-Editor/) |
-| <img src="vistral-icon.png" alt="" width="28"> Vistral | [App Store](https://apps.apple.com/us/app/vistral/id6759879882) | [apps-h3p.com](https://apps-h3p.com/) |
+| Product | What it is | Product site | App Store |
+| --- | --- | --- | --- |
+| <img src="neon-icon.png" alt="" width="28"> Neon Vision Editor | Native code and Markdown editor for Apple platforms | [Product site](https://h3pdesign.github.io/Neon-Vision-Editor/) | [App Store](https://apps.apple.com/us/app/neon-vision-editor/id6758950965) |
+| <img src="gitbird-icon.png" alt="" width="28"> GitBird | Focused macOS notifications for GitHub and GitLab | [Repository](https://github.com/h3pdesign/GitBird) | — |
+| <img src="liquid-record-icon.png" alt="" width="28"> Liquid Record | iPhone field recorder for WAV capture, markers, playback, and export | [Product site](https://h3pdesign.github.io/Liquid-Record-Public/) | [App Store](https://apps.apple.com/us/app/liquid-record-audio-recorder/id6812232944) |
+| <img src="metrics-data-icon.png" alt="" width="28"> Metrics Data | Publisher KPIs for AdSense and GA4 | [Product site](https://h3pdesign.github.io/Metrics-Data-Public/) | [App Store](https://apps.apple.com/us/app/metrics-data/id6758959570) |
+| <img src="lingua-latina-icon.png" alt="" width="28"> Lingua Latina | Quiet Latin vocabulary, translation, and grammar companion | [Product site](https://h3pdesign.github.io/Lingua-Latina-Public/) | [App Store](https://apps.apple.com/us/app/lingua-latina/id6767503541) |
+| <img src="morphia-icon.png" alt="" width="28"> Morphia | Generative art where every canvas is a real biology simulation | [Product site](https://h3pdesign.github.io/Morphia-Public/) | [App Store](https://apps.apple.com/us/app/morphia-living-art/id6833573410) |
+| <img src="image-sorter-icon.png" alt="" width="28"> Image Sorter | A deliberate queue for organizing, naming, and processing images | [Product site](https://h3pdesign.github.io/Image-Sorter-AI-Public/) | [Mac App Store](https://apps.apple.com/us/app/image-sorter-ai/id6832581913) |
+| <img src="vistral-icon.png" alt="" width="28"> Vistral | Private, explainable dashboards for the data you choose to explore | — | [App Store](https://apps.apple.com/us/app/vistral/id6759879882) |
+| <img src="broadside-icon.png" alt="" width="28"> Broadside | Newspaper-style reader for RSS/Atom feeds, Feedly and X | [Product site](https://h3pdesign.github.io/Broadside-Public/) | [App Store](https://apps.apple.com/us/app/broadside-newspaper/id6839681018) |
+| <img src="history-vision-icon.png" alt="" width="28"> History Vision | Source-aware historical library with timelines and a Watch companion | [Product site](https://h3pdesign.github.io/History-Vision-Public/) | [App Store](https://apps.apple.com/us/app/history-vision/id6811299487) |
+| <img src="release-assistant-icon.png" alt="" width="28"> Release Assistant | Guarded release workflows with clear checks and audit-ready output | [Docs](https://apps-h3p.com/apps/release-assistant/overview) | — |
 
 All apps: [Hilthart Pedersen on the App Store](https://apps.apple.com/us/developer/hilthart-pedersen/id1875942631)
 
