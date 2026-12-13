@@ -11,6 +11,12 @@
   <a href="https://h3p.me/">Creative portfolio</a>
 </p>
 
+<p align="center">
+  <a href="https://h3pdesign.github.io/Neon-Vision-Editor/">
+    <img src="https://h3pdesign.github.io/Neon-Vision-Editor/docs/media/neon-hero-devices-1600.webp" alt="Neon Vision Editor" width="800">
+  </a>
+</p>
+
 ## Start here
 
 | Product | What it is | Visit |
@@ -24,7 +30,7 @@
 | <img src="image-sorter-icon.png" alt="" width="28"> Image Sorter | A deliberate queue for organizing, naming, and processing images | [Mac App Store](https://apps.apple.com/us/app/image-sorter-ai/id6832581913) |
 | <img src="vistral-icon.png" alt="" width="28"> Vistral | Private, explainable dashboards for the data you choose to explore | [App Store](https://apps.apple.com/us/app/vistral/id6759879882) |
 | <img src="broadside-icon.png" alt="" width="28"> Broadside | Newspaper-style reader for RSS/Atom feeds, Feedly and X | [Product site](https://h3pdesign.github.io/Broadside-Public/) |
-| <img src="history-vision-icon.png" alt="" width="28"> History Vision | Source-aware historical library with timelines and a Watch companion | [Docs](https://apps-h3p.com/apps/history-vision/overview) |
+| <img src="history-vision-icon.png" alt="" width="28"> History Vision | Source-aware historical library with timelines and a Watch companion | [Product site](https://h3pdesign.github.io/History-Vision-Public/) |
 | <img src="release-assistant-icon.png" alt="" width="28"> Release Assistant | Guarded release workflows with clear checks and audit-ready output | [Docs](https://apps-h3p.com/apps/release-assistant/overview) |
 
 ## Current releases
@@ -40,7 +46,7 @@
 | [Image Sorter](https://apps.apple.com/us/app/image-sorter-ai/id6832581913) | Released · 1.0 | macOS |
 | [Vistral](https://apps.apple.com/us/app/vistral/id6759879882) | Released · 1.0 | macOS · iPadOS · iOS · tvOS · watchOS · visionOS |
 | [Broadside](https://h3pdesign.github.io/Broadside-Public/) | Private beta | macOS · iPadOS · iOS |
-| [History Vision](https://apps-h3p.com/apps/history-vision/overview) | Private beta | macOS · iPadOS · iOS · watchOS |
+| [History Vision](https://h3pdesign.github.io/History-Vision-Public/) | Private beta | macOS · iPadOS · iOS · watchOS |
 | [Release Assistant](https://apps-h3p.com/apps/release-assistant/overview) | Internal alpha | macOS |
 
 ## Focus
