@@ -13,7 +13,7 @@
 
 <p align="center">
   <a href="https://h3pdesign.github.io/Neon-Vision-Editor/">
-    <img src="https://h3pdesign.github.io/Neon-Vision-Editor/docs/media/neon-hero-devices-1600.webp" alt="Neon Vision Editor" width="800">
+    <img src="neon-hero-devices.webp" alt="Neon Vision Editor" width="800">
   </a>
 </p>
 
