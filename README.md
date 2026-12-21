@@ -32,6 +32,7 @@
 | <img src="broadside-icon.png" alt="" width="28"> Broadside | Newspaper-style reader for RSS/Atom feeds, Feedly and X | [Product site](https://h3pdesign.github.io/Broadside-Public/) | [App Store](https://apps.apple.com/us/app/broadside-newspaper/id6839681018) |
 | <img src="history-vision-icon.png" alt="" width="28"> History Vision | Source-aware historical library with timelines and a Watch companion | [Product site](https://h3pdesign.github.io/History-Vision-Public/) | [App Store](https://apps.apple.com/us/app/history-vision/id6811299487) |
 | <img src="votum-icon.png" alt="" width="28"> Votum | German and European polls, poll averages, seats, and coalitions | [Product site](https://h3pdesign.github.io/votum-data/) · [Web app](https://h3pdesign.github.io/votum-data/app/) | [App Store](https://apps.apple.com/us/app/votum-politik-umfragen/id6847513547) |
+| <img src="prismwake-icon.png" alt="" width="28"> Prismwake | App Store analytics for your app portfolio: downloads, proceeds, and subscriptions | [Product site](https://h3pdesign.github.io/Prismwake-Public/) | [App Store](https://apps.apple.com/us/app/prismwake-app-analytics/id6849141037) |
 | <img src="release-assistant-icon.png" alt="" width="28"> Release Assistant | Guarded release workflows with clear checks and audit-ready output | [Docs](https://apps-h3p.com/apps/release-assistant/overview) | — |
 
 All apps: [Hilthart Pedersen on the App Store](https://apps.apple.com/us/developer/hilthart-pedersen/id1875942631)
@@ -51,6 +52,7 @@ All apps: [Hilthart Pedersen on the App Store](https://apps.apple.com/us/develop
 | [Broadside](https://h3pdesign.github.io/Broadside-Public/) | Released · 1.3.1 | 2026-12-12 | macOS · iPadOS · iOS |
 | [History Vision](https://h3pdesign.github.io/History-Vision-Public/) | Released · 1.1 | 2026-12-03 | macOS · iPadOS · iOS · watchOS |
 | [Votum](https://h3pdesign.github.io/votum-data/) | Released · 1.0.0 · web app live | 2026-12-16 | iPhone · iPad · Web |
+| [Prismwake](https://h3pdesign.github.io/Prismwake-Public/) | Released · 1.0.0 | 2026-12-21 | iPhone · iPad · Mac |
 | [Release Assistant](https://apps-h3p.com/apps/release-assistant/overview) | Internal alpha | — | macOS |
 
 <sub>Versions and dates from the App Store and GitHub Releases, December 2026.</sub>
