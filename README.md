@@ -17,6 +17,14 @@
   </a>
 </p>
 
+## New article
+
+<a href="https://h3pdesign.github.io/articles/apps-2026/">
+  <img src="apps-2026-cover.webp" alt="Native by default. Human by design. Fifteen apps for Apple platforms and the web." width="800">
+</a>
+
+**[Native by Default, Human by Design: A Tour of Every App I Ship in 2026](https://h3pdesign.github.io/articles/apps-2026/)** covers all fifteen apps, what changed this year, and why I keep building small, focused software.
+
 ## Start here
 
 | Product | What it is | Product site | App Store |
@@ -28,9 +36,11 @@
 | <img src="lingua-latina-icon.png" alt="" width="28"> Lingua Latina | Quiet Latin vocabulary, translation, and grammar companion | [Product site](https://h3pdesign.github.io/Lingua-Latina-Public/) | [App Store](https://apps.apple.com/us/app/lingua-latina/id6767503541) |
 | <img src="morphia-icon.png" alt="" width="28"> Morphia | Generative art where every canvas is a real biology simulation | [Product site](https://h3pdesign.github.io/Morphia-Public/) | [App Store](https://apps.apple.com/us/app/morphia-living-art/id6833573410) |
 | <img src="image-sorter-icon.png" alt="" width="28"> Image Sorter | A deliberate queue for organizing, naming, and processing images | [Product site](https://h3pdesign.github.io/Image-Sorter-AI-Public/) | [Mac App Store](https://apps.apple.com/us/app/image-sorter-ai/id6832581913) |
+| <img src="gallarium-icon.png" alt="" width="28"> Gallarium | Calm masonry image library for Mac, iPhone and iPad, sorted on device | [Product site](https://h3pdesign.github.io/gallarium/) | Coming soon · [TestFlight](https://testflight.apple.com/join/Hw9WbMkM) |
 | <img src="vistral-icon.png" alt="" width="28"> Vistral | Private, explainable dashboards for the data you choose to explore | — | [App Store](https://apps.apple.com/us/app/vistral/id6759879882) |
 | <img src="broadside-icon.png" alt="" width="28"> Broadside | Newspaper-style reader for RSS/Atom feeds, Feedly and X | [Product site](https://h3pdesign.github.io/Broadside-Public/) | [App Store](https://apps.apple.com/us/app/broadside-newspaper/id6839681018) |
 | <img src="history-vision-icon.png" alt="" width="28"> History Vision | Source-aware historical library with timelines and a Watch companion | [Product site](https://h3pdesign.github.io/History-Vision-Public/) | [App Store](https://apps.apple.com/us/app/history-vision/id6811299487) |
+| <img src="maphistory-icon.png" alt="" width="28"> MapHistory | Historic maps on 3D terrain, expeditions on a globe, and Waterloo phase by phase | [Web app](https://h3pdesign.github.io/MapHistory/) · [Repository](https://github.com/h3pdesign/MapHistory) | — |
 | <img src="votum-icon.png" alt="" width="28"> Votum | German and European polls, poll averages, seats, and coalitions | [Product site](https://h3pdesign.github.io/votum-data/) · [Web app](https://h3pdesign.github.io/votum-data/app/) | [App Store](https://apps.apple.com/us/app/votum-politik-umfragen/id6847513547) |
 | <img src="prismwake-icon.png" alt="" width="28"> Prismwake | App Store analytics for your app portfolio: downloads, proceeds, and subscriptions | [Product site](https://h3pdesign.github.io/Prismwake-Public/) | [App Store](https://apps.apple.com/us/app/prismwake-app-analytics/id6849141037) |
 | <img src="release-assistant-icon.png" alt="" width="28"> Release Assistant | Guarded release workflows with clear checks and audit-ready output | [Docs](https://apps-h3p.com/apps/release-assistant/overview) | — |
@@ -48,9 +58,11 @@ All apps: [Hilthart Pedersen on the App Store](https://apps.apple.com/us/develop
 | [Lingua Latina](https://h3pdesign.github.io/Lingua-Latina-Public/) | Released · 1.8.6 | 2026-12-07 | iPhone · iPad |
 | [Morphia](https://h3pdesign.github.io/Morphia-Public/) | Released · 1.4.0 | 2026-11-25 | iPhone · iPad · Apple Watch |
 | [Image Sorter](https://apps.apple.com/us/app/image-sorter-ai/id6832581913) | Released · 1.1 | 2026-12-05 | macOS |
+| [Gallarium](https://h3pdesign.github.io/gallarium/) | Beta on TestFlight · 1.0 coming soon | — | macOS · iPadOS · iOS |
 | [Vistral](https://apps.apple.com/us/app/vistral/id6759879882) | Released · 1.3.0 | 2026-12-12 | macOS · iPadOS · iOS · tvOS · watchOS · visionOS |
 | [Broadside](https://h3pdesign.github.io/Broadside-Public/) | Released · 1.3.1 | 2026-12-12 | macOS · iPadOS · iOS |
 | [History Vision](https://h3pdesign.github.io/History-Vision-Public/) | Released · 1.1 | 2026-12-03 | macOS · iPadOS · iOS · watchOS |
+| [MapHistory](https://h3pdesign.github.io/MapHistory/) | Live on the web | 2026-12-21 | Web |
 | [Votum](https://h3pdesign.github.io/votum-data/) | Released · 1.0.0 · web app live | 2026-12-16 | iPhone · iPad · Web |
 | [Prismwake](https://h3pdesign.github.io/Prismwake-Public/) | Released · 1.0.0 | 2026-12-21 | iPhone · iPad · Mac |
 | [Release Assistant](https://apps-h3p.com/apps/release-assistant/overview) | Internal alpha | — | macOS |
