@@ -36,7 +36,7 @@
 | <img src="lingua-latina-icon.png" alt="" width="28"> Lingua Latina | Quiet Latin vocabulary, translation, and grammar companion | [Product site](https://h3pdesign.github.io/Lingua-Latina-Public/) | [App Store](https://apps.apple.com/us/app/lingua-latina/id6767503541) |
 | <img src="morphia-icon.png" alt="" width="28"> Morphia | Generative art where every canvas is a real biology simulation | [Product site](https://h3pdesign.github.io/Morphia-Public/) | [App Store](https://apps.apple.com/us/app/morphia-living-art/id6833573410) |
 | <img src="image-sorter-icon.png" alt="" width="28"> Image Sorter | A deliberate queue for organizing, naming, and processing images | [Product site](https://h3pdesign.github.io/Image-Sorter-AI-Public/) | [Mac App Store](https://apps.apple.com/us/app/image-sorter-ai/id6832581913) |
-| <img src="gallarium-icon.png" alt="" width="28"> Gallarium | Calm masonry image library for Mac, iPhone and iPad, sorted on device | [Product site](https://h3pdesign.github.io/gallarium/) | Coming soon · [TestFlight](https://testflight.apple.com/join/Hw9WbMkM) |
+| <img src="gallarium-icon.png" alt="" width="28"> Gallarium | Calm masonry image library for Mac, iPhone and iPad, sorted on device | [Product site](https://h3pdesign.github.io/gallarium/) | [App Store](https://apps.apple.com/app/gallarium-image-masonry/id6849888587) · [Mac beta](https://testflight.apple.com/join/Hw9WbMkM) |
 | <img src="vistral-icon.png" alt="" width="28"> Vistral | Private, explainable dashboards for the data you choose to explore | [Product site](https://h3pdesign.github.io/Vistral-Public/) | [App Store](https://apps.apple.com/us/app/vistral/id6759879882) |
 | <img src="broadside-icon.png" alt="" width="28"> Broadside | Newspaper-style reader for RSS/Atom feeds, Feedly and X | [Product site](https://h3pdesign.github.io/Broadside-Public/) | [App Store](https://apps.apple.com/us/app/broadside-newspaper/id6839681018) |
 | <img src="history-vision-icon.png" alt="" width="28"> History Vision | Source-aware historical library with timelines and a Watch companion | [Product site](https://h3pdesign.github.io/History-Vision-Public/) | [App Store](https://apps.apple.com/us/app/history-vision/id6811299487) |
@@ -58,7 +58,7 @@ All apps: [Hilthart Pedersen on the App Store](https://apps.apple.com/us/develop
 | [Lingua Latina](https://h3pdesign.github.io/Lingua-Latina-Public/) | Released · 1.8.6 | 2026-12-07 | iPhone · iPad |
 | [Morphia](https://h3pdesign.github.io/Morphia-Public/) | Released · 1.4.0 | 2026-11-25 | iPhone · iPad · Apple Watch |
 | [Image Sorter](https://apps.apple.com/us/app/image-sorter-ai/id6832581913) | Released · 1.1 | 2026-12-05 | macOS |
-| [Gallarium](https://h3pdesign.github.io/gallarium/) | Beta on TestFlight · 1.0 coming soon | — | macOS · iPadOS · iOS |
+| [Gallarium](https://h3pdesign.github.io/gallarium/) | Released · 1.0 (Mac beta on TestFlight) | 2026-12-22 | macOS · iPadOS · iOS |
 | [Vistral](https://apps.apple.com/us/app/vistral/id6759879882) | Released · 1.3.0 | 2026-12-12 | macOS · iPadOS · iOS · tvOS · watchOS · visionOS |
 | [Broadside](https://h3pdesign.github.io/Broadside-Public/) | Released · 1.3.1 | 2026-12-12 | macOS · iPadOS · iOS |
 | [History Vision](https://h3pdesign.github.io/History-Vision-Public/) | Released · 1.1 | 2026-12-03 | macOS · iPadOS · iOS · watchOS |
