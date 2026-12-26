@@ -17,6 +17,14 @@
   </a>
 </p>
 
+## MapHistory
+
+<a href="https://h3pdesign.github.io/MapHistory/">
+  <img src="maphistory-video-cover.webp" alt="MapHistory: the history of the world, on maps. A globe with the events, borders and convoys of the 20th century." width="800">
+</a>
+
+**[The history of the world, on maps](https://h3pdesign.github.io/MapHistory/)** joins more than 14,000 events and journeys on one timeline, from the Ice Age to today. Walk through ancient Rome in 3D, sail with Cook, stand in the middle of Trafalgar, or watch Vermeer paint the Girl with a Pearl Earring. Free in your browser, in English and German, no account needed.
+
 ## New article
 
 <a href="https://h3pdesign.github.io/articles/apps-2026/">
@@ -40,7 +48,7 @@
 | <img src="vistral-icon.png" alt="" width="28"> Vistral | Private, explainable dashboards for the data you choose to explore | [Product site](https://h3pdesign.github.io/Vistral-Public/) | [App Store](https://apps.apple.com/us/app/vistral/id6759879882) |
 | <img src="broadside-icon.png" alt="" width="28"> Broadside | Newspaper-style reader for RSS/Atom feeds, Feedly and X | [Product site](https://h3pdesign.github.io/Broadside-Public/) | [App Store](https://apps.apple.com/us/app/broadside-newspaper/id6839681018) |
 | <img src="history-vision-icon.png" alt="" width="28"> History Vision | Source-aware historical library with timelines and a Watch companion | [Product site](https://h3pdesign.github.io/History-Vision-Public/) | [App Store](https://apps.apple.com/us/app/history-vision/id6811299487) |
-| <img src="maphistory-icon.png" alt="" width="28"> MapHistory | Historic maps on 3D terrain, expeditions on a globe, and Waterloo phase by phase | [Product site](https://h3pdesign.github.io/MapHistory/) · [Repository](https://github.com/h3pdesign/MapHistory) | — |
+| <img src="maphistory-icon.png" alt="" width="28"> MapHistory | The history of the world on globes, old maps and 3D terrain, with expeditions and battles | [Product site](https://h3pdesign.github.io/MapHistory/) · [Repository](https://github.com/h3pdesign/MapHistory) | — |
 | <img src="votum-icon.png" alt="" width="28"> Votum | German and European polls, poll averages, seats, and coalitions | [Product site](https://h3pdesign.github.io/votum-data/) · [Web app](https://h3pdesign.github.io/votum-data/app/) | [App Store](https://apps.apple.com/us/app/votum-politik-umfragen/id6847513547) |
 | <img src="prismwake-icon.png" alt="" width="28"> Prismwake | App Store analytics for your app portfolio: downloads, proceeds, and subscriptions | [Product site](https://h3pdesign.github.io/Prismwake-Public/) | [App Store](https://apps.apple.com/us/app/prismwake-app-analytics/id6849141037) |
 | <img src="release-assistant-icon.png" alt="" width="28"> Release Assistant | Guarded release workflows with clear checks and audit-ready output | [Docs](https://apps-h3p.com/apps/release-assistant/overview) | — |
