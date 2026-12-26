@@ -19,11 +19,13 @@
 
 ## MapHistory
 
-<a href="https://h3pdesign.github.io/MapHistory/">
-  <img src="maphistory-video-cover.webp" alt="MapHistory: the history of the world, on maps. A globe with the events, borders and convoys of the 20th century." width="800">
+<a href="https://youtu.be/uVMEFmnYzus">
+  <img src="maphistory-video-cover.webp" alt="Watch the introduction to MapHistory on YouTube: the history of the world, on maps. A globe with the events, borders and convoys of the 20th century." width="800">
 </a>
 
 **[The history of the world, on maps](https://h3pdesign.github.io/MapHistory/)** joins more than 14,000 events and journeys on one timeline, from the Ice Age to today. Walk through ancient Rome in 3D, sail with Cook, stand in the middle of Trafalgar, or watch Vermeer paint the Girl with a Pearl Earring. Free in your browser, in English and German, no account needed.
+
+[Watch the introduction](https://youtu.be/uVMEFmnYzus) · [Open MapHistory](https://h3pdesign.github.io/MapHistory/)
 
 ## New article
 
