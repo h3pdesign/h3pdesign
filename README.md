@@ -63,20 +63,20 @@ All apps: [Hilthart Pedersen on the App Store](https://apps.apple.com/us/develop
 
 | Product | Status | Updated | Platforms |
 | --- | --- | --- | --- |
-| [Neon Vision Editor](https://h3pdesign.github.io/Neon-Vision-Editor/) | Released · 2.4.0 on the App Store · 2.4.2 on GitHub | 2026-12-13 | macOS · iPadOS · iOS · visionOS |
+| [Neon Vision Editor](https://h3pdesign.github.io/Neon-Vision-Editor/) | Released · 2.6.2 on iPhone, iPad and GitHub · 2.5.4 on the Mac App Store | 2026-12-22 | macOS · iPadOS · iOS · visionOS |
 | [GitBird](https://github.com/h3pdesign/GitBird) | Released · 2.1.10 on GitHub | 2026-10-25 | macOS |
-| [Liquid Record](https://h3pdesign.github.io/Liquid-Record-Public/) | Released · 1.6.0 | 2026-12-08 | iPhone · iPad · Apple Watch |
-| [Metrics Data](https://h3pdesign.github.io/Metrics-Data-Public/) | Released · 1.1.5 | 2026-11-25 | iPhone · iPad · Apple Watch |
-| [Lingua Latina](https://h3pdesign.github.io/Lingua-Latina-Public/) | Released · 1.8.6 | 2026-12-07 | iPhone · iPad |
-| [Morphia](https://h3pdesign.github.io/Morphia-Public/) | Released · 1.4.0 | 2026-11-25 | iPhone · iPad · Apple Watch |
-| [Image Sorter](https://apps.apple.com/us/app/image-sorter-ai/id6832581913) | Released · 1.1 | 2026-12-05 | macOS |
-| [Gallarium](https://h3pdesign.github.io/gallarium/) | Released · 1.0 (Mac beta on TestFlight) | 2026-12-22 | macOS · iPadOS · iOS |
-| [Vistral](https://apps.apple.com/us/app/vistral/id6759879882) | Released · 1.3.0 | 2026-12-12 | macOS · iPadOS · iOS · tvOS · watchOS · visionOS |
-| [Broadside](https://h3pdesign.github.io/Broadside-Public/) | Released · 1.3.1 | 2026-12-12 | macOS · iPadOS · iOS |
-| [History Vision](https://h3pdesign.github.io/History-Vision-Public/) | Released · 1.1 | 2026-12-03 | macOS · iPadOS · iOS · watchOS |
+| [Liquid Record](https://h3pdesign.github.io/Liquid-Record-Public/) | Released · 1.7.0 | 2026-12-20 | iPhone · iPad · Apple Watch |
+| [Metrics Data](https://h3pdesign.github.io/Metrics-Data-Public/) | Released · 1.1.8 | 2026-12-16 | iPhone · iPad · Apple Watch |
+| [Lingua Latina](https://h3pdesign.github.io/Lingua-Latina-Public/) | Released · 1.9.1 | 2026-12 | iPhone · iPad |
+| [Morphia](https://h3pdesign.github.io/Morphia-Public/) | Released · 1.5.1 | 2026-12 | iPhone · iPad · Apple Watch |
+| [Image Sorter](https://apps.apple.com/us/app/image-sorter-ai/id6832581913) | Released · 1.3 | 2026-12-16 | macOS |
+| [Gallarium](https://h3pdesign.github.io/gallarium/) | Released · 1.3 (Mac beta on TestFlight) | 2026-12-29 | macOS · iPadOS · iOS |
+| [Vistral](https://apps.apple.com/us/app/vistral/id6759879882) | Released · 1.4.1 | 2026-12 | macOS · iPadOS · iOS · tvOS · watchOS · visionOS |
+| [Broadside](https://h3pdesign.github.io/Broadside-Public/) | Released · 1.8.0 on Mac · 1.5.0 on iPhone and iPad | 2026-12-21 | macOS · iPadOS · iOS |
+| [History Vision](https://h3pdesign.github.io/History-Vision-Public/) | Released · 1.2 · 1.1.2 on Mac | 2026-12-29 | macOS · iPadOS · iOS · watchOS |
 | [Orbiseum](https://orbiseum.com/) | Live on the web | 2026-12-27 | Web |
-| [Votum](https://h3pdesign.github.io/votum-data/) | Released · 1.0.0 · web app live | 2026-12-16 | iPhone · iPad · Web |
-| [Prismwake](https://h3pdesign.github.io/Prismwake-Public/) | Released · 1.0.0 | 2026-12-21 | iPhone · iPad · Mac |
+| [Votum](https://h3pdesign.github.io/votum-data/) | Released · 1.2 · web app live | 2026-12 | iPhone · iPad · Web |
+| [Prismwake](https://h3pdesign.github.io/Prismwake-Public/) | Released · 1.1.1 | 2026-12 | iPhone · iPad · Mac |
 | [Release Assistant](https://apps-h3p.com/apps/release-assistant/overview) | Internal alpha | — | macOS |
 
 <sub>Versions and dates from the App Store and GitHub Releases, December 2026.</sub>
