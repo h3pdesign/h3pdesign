@@ -67,8 +67,8 @@ All apps: [Hilthart Pedersen on the App Store](https://apps.apple.com/us/develop
 | [GitBird](https://github.com/h3pdesign/GitBird) | Released · 2.1.10 on GitHub | 2026-10-25 | macOS |
 | [Liquid Record](https://h3pdesign.github.io/Liquid-Record-Public/) | Released · 1.7.0 | 2026-12-20 | iPhone · iPad · Apple Watch |
 | [Metrics Data](https://h3pdesign.github.io/Metrics-Data-Public/) | Released · 1.1.8 | 2026-12-16 | iPhone · iPad · Apple Watch |
-| [Lingua Latina](https://h3pdesign.github.io/Lingua-Latina-Public/) | Released · 1.10 | 2026-12-29 | iPhone · iPad |
-| [Morphia](https://h3pdesign.github.io/Morphia-Public/) | Released · 1.5.1 | 2026-12-23 | iPhone · iPad · Apple Watch |
+| [Lingua Latina](https://h3pdesign.github.io/Lingua-Latina-Public/) | Released · 1.10 · 1.9.1 on Mac | 2026-12-29 | iPhone · iPad · Mac |
+| [Morphia](https://h3pdesign.github.io/Morphia-Public/) | Released · 1.5.1 | 2026-12-23 | iPhone · iPad · Mac · Apple Watch |
 | [Image Sorter](https://apps.apple.com/us/app/image-sorter-ai/id6832581913) | Released · 1.3 | 2026-12-16 | macOS |
 | [Gallarium](https://h3pdesign.github.io/gallarium/) | Released · 1.3.1 on iPhone and iPad · also on the Mac App Store | 2026-12-31 | macOS · iPadOS · iOS |
 | [Vistral](https://apps.apple.com/us/app/vistral/id6759879882) | Released · 1.4.1 | 2026-12-23 | macOS · iPadOS · iOS · tvOS · watchOS · visionOS |
