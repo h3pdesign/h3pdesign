@@ -79,7 +79,7 @@ All apps: [Hilthart Pedersen on the App Store](https://apps.apple.com/us/develop
 | [Prismwake](https://h3pdesign.github.io/Prismwake-Public/) | Released · 1.2 | 2026-12-30 | iPhone · iPad · Mac |
 | [Release Assistant](https://apps-h3p.com/apps/release-assistant/overview) | Internal alpha | — | macOS |
 
-<sub>Versions and dates from the App Store and GitHub Releases, December 2026.</sub>
+<sub>Versions and dates from the App Store and GitHub Releases, January 2027.</sub>
 
 ## Focus
 
