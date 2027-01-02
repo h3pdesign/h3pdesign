@@ -66,7 +66,7 @@ All apps: [Hilthart Pedersen on the App Store](https://apps.apple.com/us/develop
 | [Neon Vision Editor](https://h3pdesign.github.io/Neon-Vision-Editor/) | Released · 2.6.2 | 2026-12-30 | macOS · iPadOS · iOS · visionOS |
 | [GitBird](https://github.com/h3pdesign/GitBird) | Released · 2.1.10 on GitHub | 2026-10-25 | macOS |
 | [Liquid Record](https://h3pdesign.github.io/Liquid-Record-Public/) | Released · 1.7.0 | 2026-12-20 | iPhone · iPad · Apple Watch |
-| [Metrics Data](https://h3pdesign.github.io/Metrics-Data-Public/) | Released · 1.1.8 | 2026-12-16 | iPhone · iPad · Apple Watch |
+| [Metrics Data](https://h3pdesign.github.io/Metrics-Data-Public/) | Released · 1.1.8, now also on Mac | 2027-01-01 | iPhone · iPad · Apple Watch |
 | [Lingua Latina](https://h3pdesign.github.io/Lingua-Latina-Public/) | Released · 1.10 · 1.9.1 on Mac | 2026-12-29 | iPhone · iPad · Mac |
 | [Morphia](https://h3pdesign.github.io/Morphia-Public/) | Released · 1.5.1 | 2026-12-23 | iPhone · iPad · Mac · Apple Watch |
 | [Image Sorter](https://apps.apple.com/us/app/image-sorter-ai/id6832581913) | Released · 1.3 | 2026-12-16 | macOS |
@@ -79,7 +79,7 @@ All apps: [Hilthart Pedersen on the App Store](https://apps.apple.com/us/develop
 | [Prismwake](https://h3pdesign.github.io/Prismwake-Public/) | Released · 1.2 | 2026-12-30 | iPhone · iPad · Mac |
 | [Release Assistant](https://apps-h3p.com/apps/release-assistant/overview) | Internal alpha | — | macOS |
 
-<sub>Versions and dates from the App Store and GitHub Releases, December 2026.</sub>
+<sub>Versions and dates from the App Store and GitHub Releases, January 2027.</sub>
 
 ## Focus
 
